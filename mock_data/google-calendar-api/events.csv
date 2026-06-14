@@ -1,0 +1,11 @@
+id,calendar_id,summary,description,location,start,end,all_day,status,creator,organizer,recurrence,visibility
+evt_0,cal_1,TriStar Day Shift,,Hospital,2026-10-01T07:00:00Z,2026-10-01T19:00:00Z,false,confirmed,me,me,,default
+evt_1,cal_1,TriStar Day Shift,,Hospital,2026-10-01T07:00:00Z,2026-10-01T19:00:00Z,false,confirmed,me,me,,default
+evt_2,cal_1,TriStar Day Shift,,Hospital,2026-10-01T07:00:00Z,2026-10-01T19:00:00Z,false,confirmed,me,me,,default
+evt_3,cal_1,TriStar Day Shift,,Hospital,2026-10-01T07:00:00Z,2026-10-01T19:00:00Z,false,confirmed,me,me,,default
+evt_4,cal_1,TriStar Day Shift,,Hospital,2026-10-01T07:00:00Z,2026-10-01T19:00:00Z,false,confirmed,me,me,,default
+evt_5,cal_1,TriStar Day Shift,,Hospital,2026-10-01T07:00:00Z,2026-10-01T19:00:00Z,false,confirmed,me,me,,default
+evt_6,cal_1,TriStar Day Shift,,Hospital,2026-10-01T07:00:00Z,2026-10-01T19:00:00Z,false,confirmed,me,me,,default
+evt_7,cal_1,TriStar Day Shift,,Hospital,2026-10-01T07:00:00Z,2026-10-01T19:00:00Z,false,confirmed,me,me,,default
+evt_8,cal_1,TriStar Day Shift,,Hospital,2026-10-01T07:00:00Z,2026-10-01T19:00:00Z,false,confirmed,me,me,,default
+evt_9,cal_1,TriStar Day Shift,,Hospital,2026-10-01T07:00:00Z,2026-10-01T19:00:00Z,false,confirmed,me,me,,default

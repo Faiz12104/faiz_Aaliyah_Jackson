@@ -1,0 +1,21 @@
+transaction_id,account_id,amount,iso_currency_code,date,name,merchant_name,category,pending,payment_channel
+txn_0,acc_1,18.48,USD,2026-09-15,Valentine LLC,Berger-Byrd,Food/Drink,false,in store
+txn_1,acc_1,42.64,USD,2026-09-15,"Tucker, Ray and Marquez",White-Hernandez,Food/Drink,false,in store
+txn_2,acc_1,87.05,USD,2026-09-15,"Rice, Jordan and Palmer","Hernandez, Mendoza and Tapia",Food/Drink,false,in store
+txn_3,acc_1,74.24,USD,2026-09-15,Guzman-Chen,"Palmer, Edwards and Johnson",Food/Drink,false,in store
+txn_4,acc_1,37.92,USD,2026-09-15,Austin Ltd,"May, Rivera and Mitchell",Food/Drink,false,in store
+txn_5,acc_1,55.77,USD,2026-09-15,Baxter Group,Marquez-Massey,Food/Drink,false,in store
+txn_6,acc_1,15.53,USD,2026-09-15,"Johnson, Barnes and Ibarra",Mullins-Hicks,Food/Drink,false,in store
+txn_7,acc_1,16.13,USD,2026-09-15,James-Hunter,Johns-Gallegos,Food/Drink,false,in store
+txn_8,acc_1,96.12,USD,2026-09-15,Davis-Watts,Maldonado Ltd,Food/Drink,false,in store
+txn_9,acc_1,8.0,USD,2026-09-15,Moore and Sons,Richards-Marquez,Food/Drink,false,in store
+txn_10,acc_1,87.57,USD,2026-09-15,James-Dixon,"Evans, Parker and Davis",Food/Drink,false,in store
+txn_11,acc_1,63.79,USD,2026-09-15,Mcpherson Inc,"Gordon, Mckee and Mcdonald",Food/Drink,false,in store
+txn_12,acc_1,9.72,USD,2026-09-15,Jones-Mcdonald,"Richardson, Wilson and Garner",Food/Drink,false,in store
+txn_13,acc_1,81.54,USD,2026-09-15,"Jones, Barajas and May","Zhang, Cameron and Bolton",Food/Drink,false,in store
+txn_14,acc_1,35.43,USD,2026-09-15,"Bauer, Smith and Juarez",Hawkins-Greer,Food/Drink,false,in store
+txn_15,acc_1,27.23,USD,2026-09-15,Waters and Sons,"Robinson, Carr and Johnson",Food/Drink,false,in store
+txn_16,acc_1,81.19,USD,2026-09-15,Green LLC,Collins-Goodman,Food/Drink,false,in store
+txn_17,acc_1,72.49,USD,2026-09-15,Ware Inc,Nguyen-Taylor,Food/Drink,false,in store
+txn_18,acc_1,67.85,USD,2026-09-15,Flores-Phelps,Rivas-Edwards,Food/Drink,false,in store
+txn_19,acc_1,75.55,USD,2026-09-15,Collins Group,Lewis-Mullen,Food/Drink,false,in store

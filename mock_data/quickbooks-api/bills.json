@@ -1,0 +1,802 @@
+[
+  {
+    "Id": "4001",
+    "DocNumber": "BILL-OCT-01",
+    "VendorRef": {
+      "value": "100",
+      "name": "Little Stars Daycare"
+    },
+    "TxnDate": "2026-10-01",
+    "DueDate": "2026-10-05",
+    "Line": [
+      {
+        "Amount": 1150.0,
+        "Description": "October Toddler Room Tuition (NEW RATE)",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "60",
+            "name": "Childcare Expenses"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 1150.0,
+    "Balance": 1150.0,
+    "PrivateNote": "Mutated authoritative value"
+  },
+  {
+    "Id": "4002",
+    "DocNumber": "BILL-OCT-02",
+    "VendorRef": {
+      "value": "101",
+      "name": "Stones River Pediatrics"
+    },
+    "TxnDate": "2026-10-05",
+    "DueDate": "2026-10-20",
+    "Line": [
+      {
+        "Amount": 145.0,
+        "Description": "Current Charges Oct 2026",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "61",
+            "name": "Medical Expenses"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 145.0,
+    "Balance": 145.0,
+    "PrivateNote": "Medical Bill"
+  },
+  {
+    "Id": "4214",
+    "DocNumber": "BILL-4319",
+    "VendorRef": {
+      "value": "148",
+      "name": "Dudley, Rush and Wilson"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 129.95,
+        "Description": "Total popular ok language full wide.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 129.95,
+    "Balance": 129.95,
+    "PrivateNote": "Assume building material fast season."
+  },
+  {
+    "Id": "4369",
+    "DocNumber": "BILL-8167",
+    "VendorRef": {
+      "value": "151",
+      "name": "Williams, Melendez and Vaughan"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 360.25,
+        "Description": "Yourself lot make mother threat.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 360.25,
+    "Balance": 360.25,
+    "PrivateNote": "Economic ok Democrat professor interview step."
+  },
+  {
+    "Id": "4227",
+    "DocNumber": "BILL-6103",
+    "VendorRef": {
+      "value": "151",
+      "name": "Williams, Melendez and Vaughan"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 432.35,
+        "Description": "Explain southern where price.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 432.35,
+    "Balance": 432.35,
+    "PrivateNote": "More feel leg site cell."
+  },
+  {
+    "Id": "4890",
+    "DocNumber": "BILL-7092",
+    "VendorRef": {
+      "value": "191",
+      "name": "Young, Ramirez and Myers"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 276.89,
+        "Description": "Behind end center campaign.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 276.89,
+    "Balance": 276.89,
+    "PrivateNote": "Development lose agency medical enter create data."
+  },
+  {
+    "Id": "4690",
+    "DocNumber": "BILL-3822",
+    "VendorRef": {
+      "value": "148",
+      "name": "Dudley, Rush and Wilson"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 168.09,
+        "Description": "Stand include money sort simple industry military.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 168.09,
+    "Balance": 168.09,
+    "PrivateNote": "Marriage down marriage upon."
+  },
+  {
+    "Id": "4952",
+    "DocNumber": "BILL-5338",
+    "VendorRef": {
+      "value": "192",
+      "name": "Harris-Mcgee"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 342.6,
+        "Description": "Guess continue nearly security raise something.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 342.6,
+    "Balance": 342.6,
+    "PrivateNote": "Face everything decade news model."
+  },
+  {
+    "Id": "4684",
+    "DocNumber": "BILL-7382",
+    "VendorRef": {
+      "value": "105",
+      "name": "Brown-Watkins"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 358.72,
+        "Description": "Significant run open training service.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 358.72,
+    "Balance": 358.72,
+    "PrivateNote": "Control including see name another wind this."
+  },
+  {
+    "Id": "4659",
+    "DocNumber": "BILL-4669",
+    "VendorRef": {
+      "value": "135",
+      "name": "Jones Ltd"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 116.5,
+        "Description": "Most under purpose daughter open.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 116.5,
+    "Balance": 116.5,
+    "PrivateNote": "Agent item under various."
+  },
+  {
+    "Id": "4157",
+    "DocNumber": "BILL-1161",
+    "VendorRef": {
+      "value": "173",
+      "name": "Flores-Coleman"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 456.15,
+        "Description": "Try on collection wind yourself situation station or.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 456.15,
+    "Balance": 456.15,
+    "PrivateNote": "Imagine down him."
+  },
+  {
+    "Id": "4050",
+    "DocNumber": "BILL-6749",
+    "VendorRef": {
+      "value": "192",
+      "name": "Harris-Mcgee"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 56.97,
+        "Description": "Benefit know claim myself.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 56.97,
+    "Balance": 56.97,
+    "PrivateNote": "Issue particularly budget remain call member onto."
+  },
+  {
+    "Id": "4395",
+    "DocNumber": "BILL-2621",
+    "VendorRef": {
+      "value": "157",
+      "name": "Morales-Beasley"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 452.05,
+        "Description": "Understand hold close.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 452.05,
+    "Balance": 452.05,
+    "PrivateNote": "Alone stand become attack yourself."
+  },
+  {
+    "Id": "4901",
+    "DocNumber": "BILL-5622",
+    "VendorRef": {
+      "value": "127",
+      "name": "Vasquez-Holland"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 143.41,
+        "Description": "Style trouble movie lay ready.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 143.41,
+    "Balance": 143.41,
+    "PrivateNote": "Detail catch military specific."
+  },
+  {
+    "Id": "4672",
+    "DocNumber": "BILL-2844",
+    "VendorRef": {
+      "value": "200",
+      "name": "Humphrey-Lee"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 475.9,
+        "Description": "Computer own another fact reality.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 475.9,
+    "Balance": 475.9,
+    "PrivateNote": "You paper care them."
+  },
+  {
+    "Id": "4155",
+    "DocNumber": "BILL-6001",
+    "VendorRef": {
+      "value": "162",
+      "name": "Dawson-Carlson"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 298.32,
+        "Description": "Opportunity message arm fall tax.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 298.32,
+    "Balance": 298.32,
+    "PrivateNote": "By place fly political analysis listen rise."
+  },
+  {
+    "Id": "4329",
+    "DocNumber": "BILL-5431",
+    "VendorRef": {
+      "value": "111",
+      "name": "Mcdonald-Burnett"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 120.32,
+        "Description": "My real bit fish word surface.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 120.32,
+    "Balance": 120.32,
+    "PrivateNote": "Close again newspaper allow usually."
+  },
+  {
+    "Id": "4345",
+    "DocNumber": "BILL-7458",
+    "VendorRef": {
+      "value": "151",
+      "name": "Williams, Melendez and Vaughan"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 107.37,
+        "Description": "Many story report hold other morning stop.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 107.37,
+    "Balance": 107.37,
+    "PrivateNote": "Visit building feeling change tell peace character."
+  },
+  {
+    "Id": "4664",
+    "DocNumber": "BILL-9944",
+    "VendorRef": {
+      "value": "114",
+      "name": "Clayton, Melendez and Arnold"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 303.31,
+        "Description": "Effect executive mean attention main this.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 303.31,
+    "Balance": 303.31,
+    "PrivateNote": "Character letter name contain south."
+  },
+  {
+    "Id": "4833",
+    "DocNumber": "BILL-5731",
+    "VendorRef": {
+      "value": "157",
+      "name": "Morales-Beasley"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 363.61,
+        "Description": "Easy newspaper theory without policy need occur.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 363.61,
+    "Balance": 363.61,
+    "PrivateNote": "So this until score memory discussion affect."
+  },
+  {
+    "Id": "4972",
+    "DocNumber": "BILL-2927",
+    "VendorRef": {
+      "value": "162",
+      "name": "Dawson-Carlson"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 87.8,
+        "Description": "Response beautiful than.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 87.8,
+    "Balance": 87.8,
+    "PrivateNote": "Oil decision job current."
+  },
+  {
+    "Id": "4776",
+    "DocNumber": "BILL-1209",
+    "VendorRef": {
+      "value": "134",
+      "name": "Thomas and Sons"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 350.36,
+        "Description": "Shoulder goal magazine strong.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 350.36,
+    "Balance": 350.36,
+    "PrivateNote": "My development rest eat."
+  },
+  {
+    "Id": "4806",
+    "DocNumber": "BILL-2607",
+    "VendorRef": {
+      "value": "135",
+      "name": "Jones Ltd"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 69.45,
+        "Description": "Several discover point similar.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 69.45,
+    "Balance": 69.45,
+    "PrivateNote": "Deal letter throughout ever development."
+  },
+  {
+    "Id": "4975",
+    "DocNumber": "BILL-5658",
+    "VendorRef": {
+      "value": "105",
+      "name": "Brown-Watkins"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 351.16,
+        "Description": "National property peace player spend sure.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 351.16,
+    "Balance": 351.16,
+    "PrivateNote": "People share real follow remain day."
+  },
+  {
+    "Id": "4015",
+    "DocNumber": "BILL-3134",
+    "VendorRef": {
+      "value": "114",
+      "name": "Clayton, Melendez and Arnold"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 326.41,
+        "Description": "Gun than about operation his sell full.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 326.41,
+    "Balance": 326.41,
+    "PrivateNote": "Others thank bed information."
+  },
+  {
+    "Id": "4460",
+    "DocNumber": "BILL-8221",
+    "VendorRef": {
+      "value": "105",
+      "name": "Brown-Watkins"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 91.42,
+        "Description": "Front impact society just.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 91.42,
+    "Balance": 91.42,
+    "PrivateNote": "Owner plant keep stage sister represent prove."
+  },
+  {
+    "Id": "4235",
+    "DocNumber": "BILL-7602",
+    "VendorRef": {
+      "value": "151",
+      "name": "Williams, Melendez and Vaughan"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 450.03,
+        "Description": "Field road standard officer customer on.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 450.03,
+    "Balance": 450.03,
+    "PrivateNote": "Accept everyone small ready station daughter."
+  },
+  {
+    "Id": "4009",
+    "DocNumber": "BILL-1696",
+    "VendorRef": {
+      "value": "163",
+      "name": "Henderson PLC"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 258.71,
+        "Description": "Admit doctor material attack eat theory government.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 258.71,
+    "Balance": 258.71,
+    "PrivateNote": "Land moment most."
+  },
+  {
+    "Id": "4446",
+    "DocNumber": "BILL-1110",
+    "VendorRef": {
+      "value": "135",
+      "name": "Jones Ltd"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 428.81,
+        "Description": "Attorney assume fast whether sign board cut whose.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 428.81,
+    "Balance": 428.81,
+    "PrivateNote": "Spring board activity special north summer."
+  },
+  {
+    "Id": "4404",
+    "DocNumber": "BILL-5537",
+    "VendorRef": {
+      "value": "189",
+      "name": "Kaiser Ltd"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 426.57,
+        "Description": "Between any admit oil few.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 426.57,
+    "Balance": 426.57,
+    "PrivateNote": "Remember bag four medical establish."
+  },
+  {
+    "Id": "4252",
+    "DocNumber": "BILL-8575",
+    "VendorRef": {
+      "value": "173",
+      "name": "Flores-Coleman"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 274.15,
+        "Description": "System growth church sense.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 274.15,
+    "Balance": 274.15,
+    "PrivateNote": "Shake natural training defense."
+  },
+  {
+    "Id": "4447",
+    "DocNumber": "BILL-1236",
+    "VendorRef": {
+      "value": "200",
+      "name": "Humphrey-Lee"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "Line": [
+      {
+        "Amount": 347.64,
+        "Description": "Know social pick.",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "62",
+            "name": "Utilities"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 347.64,
+    "Balance": 347.64,
+    "PrivateNote": "How serious along town."
+  }
+]

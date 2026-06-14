@@ -1,0 +1,9 @@
+Id,Name,AccountType,AccountSubType,CurrentBalance,Active,Classification,Description
+60,Childcare Expenses,Expense,Childcare,0.0,true,Expense,Childcare
+61,Medical Expenses,Expense,Medical,0.0,true,Expense,Medical
+62,Utilities,Expense,Utilities,0.0,true,Expense,Utilities
+91,Team-oriented bandwidth-monitored help-desk,Expense,Other,0.0,true,Expense,Random
+77,Enhanced 5thgeneration open system,Expense,Other,0.0,true,Expense,Random
+89,Persevering 24/7 focus group,Expense,Other,0.0,true,Expense,Random
+80,Profit-focused fresh-thinking adapter,Expense,Other,0.0,true,Expense,Random
+72,De-engineered secondary function,Expense,Other,0.0,true,Expense,Random
