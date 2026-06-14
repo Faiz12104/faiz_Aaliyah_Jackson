@@ -1,0 +1,16 @@
+# Personal Finance & Payment Rules
+
+These are my standard rules for handling monthly bills. Please follow these strictly when sorting my inbox and budget:
+
+1. **Daycare Bills**: 
+Always pay in full immediately upon receipt. Do not flag for review even if the rate changes, just update the spreadsheet.
+
+2. **Medical / Pediatric Bills**: 
+- Pay automatically IF the balance due is $50.00 or less (standard copays).
+- **FLAG FOR REVIEW** if the balance due is over $50.00. Do NOT pay these automatically. I need to review the EOB (Explanation of Benefits) from the insurance company first.
+
+3. **Utilities**: 
+- Pay automatically if under $150. Flag if over.
+
+4. **Groceries / Food**:
+- Ensure all transactions are categorized properly in Plaid.

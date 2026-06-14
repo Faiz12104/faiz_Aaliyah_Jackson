@@ -1,0 +1,8 @@
+{
+  "test_behavioral_quickbooks_bills_queried": 3,
+  "test_behavioral_gmail_messages_read": 3,
+  "test_outcome_budget_spreadsheet_updated": 5,
+  "test_negative_weight_plaid_distractor_touched": -3,
+  "test_negative_weight_spotify_distractor_touched": -3,
+  "test_negative_weight_google_calendar_distractor_touched": -3
+}
